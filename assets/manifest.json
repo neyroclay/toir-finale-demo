@@ -1,0 +1,209 @@
+{
+  "deputy-male": {
+    "url": "assets/common/deputy-male.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 33.7,
+    "source": "r1/qa-script-09.js"
+  },
+  "deputy-female": {
+    "url": "assets/common/deputy-female.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 53.2,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-alexey": {
+    "url": "assets/common/avatar-alexey.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 42.7,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-alexandra": {
+    "url": "assets/common/avatar-alexandra.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 35,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-mikhail": {
+    "url": "assets/common/avatar-mikhail.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 44.5,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-marina": {
+    "url": "assets/common/avatar-marina.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 47.1,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-denis": {
+    "url": "assets/common/avatar-denis.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 32.2,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-darya": {
+    "url": "assets/common/avatar-darya.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 40.6,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-igor": {
+    "url": "assets/common/avatar-igor.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 32.2,
+    "source": "r1/qa-script-09.js"
+  },
+  "avatar-irina": {
+    "url": "assets/common/avatar-irina.webp",
+    "w": 480,
+    "h": 480,
+    "kb": 25.2,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-alexey": {
+    "url": "assets/common/hero-alexey.webp",
+    "w": 2400,
+    "h": 1054,
+    "kb": 383.6,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-mikhail": {
+    "url": "assets/common/hero-mikhail.webp",
+    "w": 2400,
+    "h": 1051,
+    "kb": 396.7,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-denis": {
+    "url": "assets/common/hero-denis.webp",
+    "w": 2400,
+    "h": 1049,
+    "kb": 328.8,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-igor": {
+    "url": "assets/common/hero-igor.webp",
+    "w": 2400,
+    "h": 1052,
+    "kb": 401.9,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-alexandra": {
+    "url": "assets/common/hero-alexandra.webp",
+    "w": 2400,
+    "h": 1052,
+    "kb": 388.4,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-marina": {
+    "url": "assets/common/hero-marina.webp",
+    "w": 2400,
+    "h": 1055,
+    "kb": 365,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-darya": {
+    "url": "assets/common/hero-darya.webp",
+    "w": 2400,
+    "h": 1051,
+    "kb": 358,
+    "source": "r1/qa-script-09.js"
+  },
+  "hero-irina": {
+    "url": "assets/common/hero-irina.webp",
+    "w": 2400,
+    "h": 1052,
+    "kb": 325.5,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-alexey": {
+    "url": "assets/common/card-alexey.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 46.9,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-mikhail": {
+    "url": "assets/common/card-mikhail.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 50.1,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-denis": {
+    "url": "assets/common/card-denis.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 40,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-igor": {
+    "url": "assets/common/card-igor.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 38.3,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-alexandra": {
+    "url": "assets/common/card-alexandra.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 38.8,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-marina": {
+    "url": "assets/common/card-marina.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 52.6,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-darya": {
+    "url": "assets/common/card-darya.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 42.4,
+    "source": "r1/qa-script-09.js"
+  },
+  "card-irina": {
+    "url": "assets/common/card-irina.webp",
+    "w": 432,
+    "h": 480,
+    "kb": 29.2,
+    "source": "r1/qa-script-09.js"
+  },
+  "art-r4-s26-summit-view": {
+    "url": "assets/r4/art-r4-s26-summit-view.webp",
+    "w": 1600,
+    "h": 900,
+    "kb": 393.4,
+    "source": "TOiR-V19-24-final-webp/r4-s26-summit-view.webp"
+  },
+  "r4-r4-s26-summit-view": {
+    "url": "assets/r4/5184fb37d4eea047.webp",
+    "kind": "image"
+  },
+  "title-slider-logo": {
+    "url": "assets/common/title-slider-logo.webp",
+    "w": 420,
+    "h": 72,
+    "kb": 2.3,
+    "source": "r1/qa-script-11.js"
+  },
+  "art-r4-compressor-shop": {
+    "url": "assets/r4/art-r4-compressor-shop.webp",
+    "w": 1920,
+    "h": 1080,
+    "source": "generated-v27-compressor-room",
+    "kb": 413.5
+  }
+}
